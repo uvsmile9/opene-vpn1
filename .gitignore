@@ -1,0 +1,8 @@
+*.key
+*.crt
+vpn-server.env
+nohup.out
+softetherdata/
+softether-vpn-data/
+__pycache__/
+*.pyc
